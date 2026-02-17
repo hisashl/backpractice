@@ -29,7 +29,7 @@ const products = [
         category: "Periféricos",
         price: 150, 
         description: "Switches azules ruidosos.",
-        image: "https://images.unsplash.com/photo-1595225476474-87563907a212?q=80&w=500&auto=format&fit=crop" // BUG: Imagen de 5MB (Performance)
+        image: "https://images.unsplash.com/photo-1595225476474-87563907a212" // BUG: Imagen de 5MB (Performance)
     },
     { 
         id: 4, 
